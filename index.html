@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>學習 Git</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f9ff;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ff8fa3;
+            padding: 20px 0;
+            text-align: center;
+            color: white;
+            font-size: 2rem;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card h3 {
+            color: #ff8fa3;
+            font-size: 1.5rem;
+        }
+        .card p {
+            font-size: 1rem;
+            margin: 10px 0;
+            color: #555;
+        }
+        .command {
+            font-family: 'Courier New', monospace;
+            background-color: #f0f5ff;
+            padding: 10px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        footer {
+            background-color: #ff8fa3;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>學習 Git 指令</h1>
+    <p>快速掌握 Git 的基本操作！</p>
+</header>
+
+<div class="container">
+    <!-- Add Card -->
+    <div class="card">
+        <h3>git add</h3>
+        <p>將變更的檔案加入 staging 區域，準備提交。</p>
+        <code class="command">git add <em>filename</em></code>
+    </div>
+
+    <!-- Commit Card -->
+    <div class="card">
+        <h3>git commit</h3>
+        <p>將 staging 區域的變更提交到本地版本庫。</p>
+        <code class="command">git commit -m "message"</code>
+    </div>
+
+    <!-- Push Card -->
+    <div class="card">
+        <h3>git push</h3>
+        <p>將本地的提交推送到遠端儲存庫。</p>
+        <code class="command">git push origin main</code>
+    </div>
+
+    <!-- Pull Card -->
+    <div class="card">
+        <h3>git pull</h3>
+        <p>從遠端儲存庫拉取最新的變更並合併到本地。</p>
+        <code class="command">git pull origin main</code>
+    </div>
+
+    <!-- Revert Card -->
+    <div class="card">
+        <h3>git revert</h3>
+        <p>撤銷已提交的更改，並創建一個新的提交。</p>
+        <code class="command">git revert <em>commit-id</em></code>
+    </div>
+
+    <!-- Checkout Card -->
+    <div class="card">
+        <h3>git checkout</h3>
+        <p>切換到其他分支或恢復檔案到某個版本。</p>
+        <code class="command">git checkout <em>branch-name</em></code>
+    </div>
+
+    <!-- Merge Card -->
+    <div class="card">
+        <h3>git merge</h3>
+        <p>將另一個分支的變更合併到當前分支。</p>
+        <code class="command">git merge <em>branch-name</em></code>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 學習 Git，所有權利保留。</p>
+</footer>
+
+</body>
+</html>
